@@ -1,0 +1,30 @@
+# Rust / Cargo
+**/target/
+
+# Python / uv
+**/__pycache__/
+*.py[codz]
+*$py.class
+.venv/
+**/.venv/
+venv/
+ENV/
+.python-version
+
+# Codon / Native build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.ll
+*.bc
+*.cir
+
+# Editors & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

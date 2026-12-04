@@ -1,0 +1,1 @@
+Install python version 3.15 using uv tool

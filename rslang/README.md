@@ -1,0 +1,1 @@
+Install rust stable version via shell script execution
